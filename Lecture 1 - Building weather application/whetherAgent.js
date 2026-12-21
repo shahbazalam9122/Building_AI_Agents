@@ -1,7 +1,7 @@
 import OpenAI from 'openai';
 import readlineSync from 'readline-sync';
 
-const GEMINI_API_KEY='';
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY || 'YOUR_GEMINI API KEY';
 
 const client = new OpenAI({
   apiKey: GEMINI_API_KEY,
